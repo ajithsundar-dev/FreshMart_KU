@@ -1,5 +1,5 @@
 """Product class. The stock status is worked out from the quantity (assumption A5)."""
-from utils import money
+from freshmart.utils import money
 
 IN_STOCK = "In Stock"
 LOW_STOCK = "Low Stock"

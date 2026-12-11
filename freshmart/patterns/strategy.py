@@ -9,7 +9,7 @@ register() call.
 from abc import ABC, abstractmethod
 from decimal import Decimal
 
-from utils import money
+from freshmart.utils import money
 
 
 class K2703191_PricingStrategy(ABC):

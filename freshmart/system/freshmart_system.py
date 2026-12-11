@@ -6,17 +6,17 @@ and the lists are written back to the JSON files after every change.
 """
 from datetime import date
 
-from models.invoice import K2703191_Invoice
-from models.notification import K2703191_Notification
-from models.order import K2703191_Order
-from models.product import K2703191_Product
-from models.user import K2703191_Admin, K2703191_Customer
-from patterns.builder import K2703191_OrderBuilder
-from patterns.decorator import create_bill
-from patterns.observer import K2703191_CustomerNotifier, K2703191_StockRestorer
-from patterns.strategy import K2703191_PricingRegistry
-from system.storage import K2703191_Storage
-from utils import (K2703191_FreshMartError, K2703191_ValidationError, customer_errors, hash_password,
+from freshmart.models.invoice import K2703191_Invoice
+from freshmart.models.notification import K2703191_Notification
+from freshmart.models.order import K2703191_Order
+from freshmart.models.product import K2703191_Product
+from freshmart.models.user import K2703191_Admin, K2703191_Customer
+from freshmart.patterns.builder import K2703191_OrderBuilder
+from freshmart.patterns.decorator import create_bill
+from freshmart.patterns.observer import K2703191_CustomerNotifier, K2703191_StockRestorer
+from freshmart.patterns.strategy import K2703191_PricingRegistry
+from freshmart.system.storage import K2703191_Storage
+from freshmart.utils import (K2703191_FreshMartError, K2703191_ValidationError, customer_errors, hash_password,
                    money)
 
 CUSTOMER_FIELDS = ["nic", "full_name", "contact_number", "delivery_address", "email"]

@@ -3,10 +3,10 @@ import os
 import unittest
 from decimal import Decimal
 
-from models.order import TIME_SLOTS
-from system.freshmart_system import K2703191_FreshMartSystem
+from freshmart.models.order import TIME_SLOTS
+from freshmart.system.freshmart_system import K2703191_FreshMartSystem
 from tests.helpers import K2703191_SystemTestCase, TODAY, TOMORROW
-from utils import K2703191_FreshMartError, K2703191_ValidationError
+from freshmart.utils import K2703191_FreshMartError, K2703191_ValidationError
 
 NEW_CUSTOMER = {"nic": "200145678912", "full_name": "Kavindi Silva", "contact_number": "0712345678",
                 "delivery_address": "45 Kandy Road, Kadawatha", "email": "kavindi@example.com"}

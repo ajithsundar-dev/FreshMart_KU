@@ -2,9 +2,9 @@
 import tkinter as tk
 from tkinter import messagebox, ttk
 
-from ui.theme import (BOLD, FONT, GREEN, SIDEBAR, SIDEBAR_TEXT, center_window, form_field, label, px,
+from freshmart.ui.theme import (BOLD, FONT, GREEN, SIDEBAR, SIDEBAR_TEXT, center_window, form_field, label, px,
                       show_error)
-from utils import K2703191_FreshMartError
+from freshmart.utils import K2703191_FreshMartError
 
 
 class K2703191_LoginWindow(tk.Frame):

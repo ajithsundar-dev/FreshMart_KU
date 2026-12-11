@@ -1,17 +1,17 @@
 """Create (or reset) the sample data in the data/ folder.
 
-main.py runs this automatically the first time the program starts.
-Run `python seed_data.py` to start again from a clean set of data.
+app.py runs this automatically the first time the program starts.
+Run `python app.py --reset` to start again from a clean set of data.
 """
 import os
 import sys
 
-from models.product import K2703191_Product
-from models.user import K2703191_Admin, K2703191_Customer
-from system.storage import K2703191_Storage
-from utils import hash_password
+from freshmart.models.product import K2703191_Product
+from freshmart.models.user import K2703191_Admin, K2703191_Customer
+from freshmart.system.storage import K2703191_Storage
+from freshmart.utils import hash_password
 
-DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 
 ADMIN_EMAIL, ADMIN_PASSWORD = "admin@freshmart.lk", "Admin@123"
 DEMO_EMAIL, DEMO_PASSWORD = "ajith@example.com", "Demo@123"

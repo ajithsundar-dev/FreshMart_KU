@@ -2,8 +2,8 @@
 import unittest
 from datetime import date
 
-from models.order import TIME_SLOTS, K2703191_Order
-from patterns.observer import K2703191_OrderObserver
+from freshmart.models.order import TIME_SLOTS, K2703191_Order
+from freshmart.patterns.observer import K2703191_OrderObserver
 from tests.helpers import K2703191_SystemTestCase, TOMORROW, line
 
 

@@ -2,7 +2,7 @@
 import unittest
 from decimal import Decimal
 
-from patterns.strategy import K2703191_PricingRegistry, K2703191_PricingStrategy
+from freshmart.patterns.strategy import K2703191_PricingRegistry, K2703191_PricingStrategy
 
 TABLE_1 = {  # category: (fee, minimum order, discount rate, tax rate)
     "Vegetables": ("300", "2000", "0.05", "0.05"),

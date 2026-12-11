@@ -3,12 +3,12 @@ import tkinter as tk
 from datetime import date, timedelta
 from tkinter import messagebox, ttk
 
-from models.order import TIME_SLOTS
-from patterns.builder import MAX_DAYS_AHEAD
-from ui.invoice_window import K2703191_InvoiceWindow
-from ui.sidebar_window import K2703191_SidebarWindow
-from ui.theme import BORDER, card, clear_table, form_field, label, make_table, px, selected_id, show_error
-from utils import K2703191_FreshMartError, fmt
+from freshmart.models.order import TIME_SLOTS
+from freshmart.patterns.builder import MAX_DAYS_AHEAD
+from freshmart.ui.invoice_window import K2703191_InvoiceWindow
+from freshmart.ui.sidebar_window import K2703191_SidebarWindow
+from freshmart.ui.theme import BORDER, card, clear_table, form_field, label, make_table, px, selected_id, show_error
+from freshmart.utils import K2703191_FreshMartError, fmt
 
 
 class K2703191_CustomerWindow(K2703191_SidebarWindow):

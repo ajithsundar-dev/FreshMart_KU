@@ -15,7 +15,7 @@ Rules (see the assumptions table):
 from abc import ABC, abstractmethod
 from decimal import Decimal
 
-from utils import money
+from freshmart.utils import money
 
 DISCOUNT_THRESHOLD = Decimal("10000")
 

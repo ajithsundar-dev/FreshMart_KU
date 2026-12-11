@@ -2,7 +2,7 @@
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 
-from ui.theme import BACKGROUND, BORDER, TEXT, center_window, label, px
+from freshmart.ui.theme import BACKGROUND, BORDER, TEXT, center_window, label, px
 
 
 class K2703191_InvoiceWindow(tk.Toplevel):

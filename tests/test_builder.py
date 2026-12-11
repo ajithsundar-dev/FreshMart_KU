@@ -2,12 +2,12 @@
 import unittest
 from datetime import timedelta
 
-from models.order import TIME_SLOTS
-from models.user import K2703191_Customer
-from patterns.builder import K2703191_OrderBuilder
-from patterns.strategy import K2703191_PricingRegistry
+from freshmart.models.order import TIME_SLOTS
+from freshmart.models.user import K2703191_Customer
+from freshmart.patterns.builder import K2703191_OrderBuilder
+from freshmart.patterns.strategy import K2703191_PricingRegistry
 from tests.helpers import TODAY, TOMORROW, product
-from utils import K2703191_ValidationError
+from freshmart.utils import K2703191_ValidationError
 
 MORNING, AFTERNOON = TIME_SLOTS[0], TIME_SLOTS[1]
 

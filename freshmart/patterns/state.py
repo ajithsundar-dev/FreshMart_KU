@@ -7,7 +7,7 @@ The base class refuses every action. Each state overrides only the actions
 it allows, so the rule "an order can only be cancelled before it is out for
 delivery" is enforced without a long if/else chain in the Order class.
 """
-from utils import K2703191_InvalidTransitionError
+from freshmart.utils import K2703191_InvalidTransitionError
 
 
 class K2703191_OrderState:

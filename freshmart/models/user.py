@@ -1,5 +1,5 @@
 """User classes. Customer and Admin both inherit from User (assumption A13)."""
-from utils import check_password
+from freshmart.utils import check_password
 
 
 class K2703191_User:

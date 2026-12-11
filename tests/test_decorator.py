@@ -2,8 +2,8 @@
 import unittest
 from decimal import Decimal
 
-from patterns.decorator import K2703191_BasicBill, K2703191_DiscountDecorator, create_bill
-from patterns.strategy import K2703191_PricingRegistry
+from freshmart.patterns.decorator import K2703191_BasicBill, K2703191_DiscountDecorator, create_bill
+from freshmart.patterns.strategy import K2703191_PricingRegistry
 from tests.helpers import line
 
 

@@ -6,7 +6,7 @@ layout keeps its shape on laptop screens scaled to 125% or 150%.
 import tkinter as tk
 from tkinter import messagebox, ttk
 
-from utils import K2703191_FreshMartError, K2703191_ValidationError
+from freshmart.utils import K2703191_FreshMartError, K2703191_ValidationError
 
 GREEN = "#1f7a3f"
 DARK_GREEN = "#17602f"

@@ -2,10 +2,10 @@
 import sys
 import tkinter as tk
 
-from ui.admin_window import K2703191_AdminWindow
-from ui.customer_window import K2703191_CustomerWindow
-from ui.login_window import K2703191_LoginWindow
-from ui.theme import BACKGROUND, apply_theme, px
+from freshmart.ui.admin_window import K2703191_AdminWindow
+from freshmart.ui.customer_window import K2703191_CustomerWindow
+from freshmart.ui.login_window import K2703191_LoginWindow
+from freshmart.ui.theme import BACKGROUND, apply_theme, px
 
 
 class K2703191_App(tk.Tk):

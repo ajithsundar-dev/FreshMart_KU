@@ -2,9 +2,9 @@
 import unittest
 from datetime import date
 
-from models.order import TIME_SLOTS, K2703191_Order
+from freshmart.models.order import TIME_SLOTS, K2703191_Order
 from tests.helpers import line
-from utils import K2703191_InvalidTransitionError
+from freshmart.utils import K2703191_InvalidTransitionError
 
 
 def new_order():

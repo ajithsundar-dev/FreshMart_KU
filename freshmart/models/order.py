@@ -7,9 +7,9 @@ its observers whenever its status changes).
 from datetime import date, datetime
 from decimal import Decimal
 
-from patterns.observer import K2703191_OrderSubject
-from patterns.state import K2703191_PlacedState, state_from_name
-from utils import money
+from freshmart.patterns.observer import K2703191_OrderSubject
+from freshmart.patterns.state import K2703191_PlacedState, state_from_name
+from freshmart.utils import money
 
 # The three fixed delivery time slots (A3)
 TIME_SLOTS = ["Morning (08:00 - 12:00)", "Afternoon (12:00 - 16:00)", "Evening (16:00 - 20:00)"]

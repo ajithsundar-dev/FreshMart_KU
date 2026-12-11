@@ -2,11 +2,11 @@
 import tkinter as tk
 from tkinter import messagebox, ttk
 
-from ui.invoice_window import K2703191_InvoiceWindow
-from ui.sidebar_window import K2703191_SidebarWindow
-from ui.theme import (BACKGROUND, BLUE, GREEN, GREY, ORANGE, RED, card, clear_table, form_field, label,
+from freshmart.ui.invoice_window import K2703191_InvoiceWindow
+from freshmart.ui.sidebar_window import K2703191_SidebarWindow
+from freshmart.ui.theme import (BACKGROUND, BLUE, GREEN, GREY, ORANGE, RED, card, clear_table, form_field, label,
                       make_table, px, selected_id, show_error, stat_tile)
-from utils import K2703191_FreshMartError, fmt
+from freshmart.utils import K2703191_FreshMartError, fmt
 
 ORDER_STATUSES = ["Placed", "Out for Delivery", "Delivered", "Cancelled"]
 

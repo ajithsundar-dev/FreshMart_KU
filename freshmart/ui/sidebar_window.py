@@ -6,7 +6,7 @@ page and then show_page() to open the first one.
 """
 import tkinter as tk
 
-from ui.theme import (BACKGROUND, BOLD, FONT, SIDEBAR, SIDEBAR_ACTIVE, SIDEBAR_HOVER, SIDEBAR_TEXT,
+from freshmart.ui.theme import (BACKGROUND, BOLD, FONT, SIDEBAR, SIDEBAR_ACTIVE, SIDEBAR_HOVER, SIDEBAR_TEXT,
                       label, px)
 
 

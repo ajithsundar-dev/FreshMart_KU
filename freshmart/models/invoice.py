@@ -1,5 +1,5 @@
 """Invoice for one order. The amounts come from the layered bill (Decorator pattern)."""
-from utils import fmt
+from freshmart.utils import fmt
 
 
 class K2703191_Invoice:

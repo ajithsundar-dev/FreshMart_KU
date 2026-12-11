@@ -8,8 +8,8 @@ never exist.
 from datetime import timedelta
 from decimal import Decimal
 
-from models.order import TIME_SLOTS, K2703191_Order, K2703191_OrderLine
-from utils import K2703191_ValidationError, fmt, money
+from freshmart.models.order import TIME_SLOTS, K2703191_Order, K2703191_OrderLine
+from freshmart.utils import K2703191_ValidationError, fmt, money
 
 MAX_DAYS_AHEAD = 14  # A4: delivery can be booked up to 14 days ahead
 

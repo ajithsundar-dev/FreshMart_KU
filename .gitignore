@@ -1,4 +1,19 @@
+# Python caches and local environments
 __pycache__/
-*.pyc
-*.tmp
+*.py[cod]
 .venv/
+venv/
+
+# Generated data files (created again by app.py on the first run) and invoice exports
+data/*
+!data/.gitkeep
+INV-*.txt
+*.tmp
+*.log
+
+# Local secrets and operating-system files
+.env
+.env.*
+Thumbs.db
+.DS_Store
+~$*

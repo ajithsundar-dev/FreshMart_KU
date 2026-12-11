@@ -1,7 +1,7 @@
 """Validation rules for NIC, phone and email (A14)."""
 import unittest
 
-from utils import valid_email, valid_nic, valid_phone
+from freshmart.utils import valid_email, valid_nic, valid_phone
 
 
 class K2703191_ValidatorTests(unittest.TestCase):

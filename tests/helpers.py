@@ -4,10 +4,10 @@ import tempfile
 import unittest
 from datetime import date, timedelta
 
-from models.order import K2703191_OrderLine
-from models.product import K2703191_Product
-from seed_data import seed
-from system.freshmart_system import K2703191_FreshMartSystem
+from freshmart.models.order import K2703191_OrderLine
+from freshmart.models.product import K2703191_Product
+from freshmart.seed_data import seed
+from freshmart.system.freshmart_system import K2703191_FreshMartSystem
 
 TODAY = date(2026, 12, 5)  # a fixed "today", so the date tests never depend on the real clock
 TOMORROW = TODAY + timedelta(days=1)
