@@ -1,0 +1,11 @@
+[
+  {
+    "user_id": "C001",
+    "nic": "199012345678",
+    "full_name": "Ajith Manoharan",
+    "contact_number": "0771234567",
+    "delivery_address": "12 Galle Road, Colombo 03",
+    "email": "ajith@example.com",
+    "password_hash": "bcb56f74c9e2152e8d2993b24425c588$23e9284bf6a34db8632d365b47575c37ff97c756f649f481356601e5fc182e77"
+  }
+]
