@@ -1,20 +1,33 @@
 # FreshMart Grocery Delivery System
 
-FreshMart is a Python desktop grocery-delivery application with separate Administrator and Customer interfaces. It uses Tkinter for the GUI, object-oriented models, five design patterns and local JSON storage. It was written for Programming III (CI6115) Coursework 2.
+FreshMart is a desktop grocery-delivery application written in Python. It has separate Administrator and Customer interfaces, a Tkinter GUI, an object-oriented model layer, five design patterns and local JSON storage. It was built for Programming III (CI6115) Coursework 2 at Kingston University.
 
-**Author:** Ajithsundar Manoharan
-
-**Kingston student ID:** K2703191
+| | |
+| --- | --- |
+| **Author** | Ajithsundar Manoharan |
+| **Student ID** | K2703191 |
+| **Language** | Python 3.10+ (tested on Python 3.14) |
+| **Dependencies** | None outside the Python standard library |
 
 ## Features
 
-- Customer registration, sign-in, product search and browsing by category.
-- Order placement with a delivery date and time slot, stock checks and order rules.
-- Itemised bills with delivery fees, discounts and tax for each product category.
-- Order history, cancellation of orders that are still Placed, and an in-app inbox of status notifications.
-- Administrator product and stock management, and order processing from Placed to Out for Delivery and Delivered.
-- Invoices that can be viewed and saved as text files.
-- Salted password hashes and input validation for emails, phone numbers and NIC numbers.
+**Customer**
+
+- Register, sign in, search products and browse by category.
+- Place an order with a delivery date and time slot. Stock and order rules are checked before the order is accepted.
+- See an itemised bill with discounts, delivery fees and tax for each product category.
+- View order history, cancel an order while it is still Placed, and read status updates in an in-app inbox.
+- View and save invoices as text files.
+
+**Administrator**
+
+- Add, edit and remove products, and manage stock.
+- Move orders from Placed to Out for Delivery and Delivered.
+
+**Security and validation**
+
+- Passwords are stored as salted hashes.
+- Email addresses, phone numbers and NIC numbers are validated.
 
 All application classes use the `K2703191_` prefix.
 
@@ -22,80 +35,84 @@ All application classes use the `K2703191_` prefix.
 
 | Pattern | Where it is used |
 | --- | --- |
-| Builder | `K2703191_OrderBuilder` creates and validates orders |
-| Observer | Order status changes send the customer a notification and return stock when an order is cancelled |
-| Strategy | Each product category has its own delivery fee, minimum order, discount and tax |
-| State | The order lifecycle: Placed, Out for Delivery, Delivered and Cancelled |
-| Decorator | The bill is built in layers: products, discount, delivery fee and tax |
+| Builder | `K2703191_OrderBuilder` creates and validates orders. |
+| Observer | An order status change notifies the customer, and a cancellation returns the stock. |
+| Strategy | Each product category has its own delivery fee, minimum order, discount and tax. |
+| State | The order lifecycle: Placed, Out for Delivery, Delivered and Cancelled. |
+| Decorator | The bill is built in layers: products, discount, delivery fee and tax. |
 
-## Requirements
+## Getting started
 
-- Python 3.10 or newer with Tkinter installed.
-- A graphical desktop for the application.
-- VS Code is optional. The project uses only Python's standard library.
-
-On Windows and macOS, the normal Python installer includes Tkinter. On Linux, install your distribution's Tkinter package (for example `python3-tk`) if it is not already available.
-
-## Run the application
-
-From the repository folder:
+### 1. Get the code
 
 ```sh
-python app.py
+git clone https://github.com/ajithsundar-dev/K2703191_FreshMart.git
+cd K2703191_FreshMart
 ```
 
-The first launch creates sample products and accounts in the `data/` folder.
+### 2. Check Python
+
+Python 3.10 or newer with Tkinter is required. The standard installers for Windows and macOS include Tkinter. On Linux, install your distribution's Tkinter package (for example `python3-tk`).
+
+No packages need to be installed.
+
+### 3. Run the application
+
+| Windows | macOS and Linux |
+| --- | --- |
+| `py app.py` | `python3 app.py` |
+
+On Windows you can also double-click `Start_FreshMart.pyw`.
+
+The first launch creates sample products and two demonstration accounts in the `data/` folder:
 
 | Role | Email | Password |
 | --- | --- | --- |
 | Administrator | `admin@freshmart.lk` | `Admin@123` |
 | Customer | `ajith@example.com` | `Demo@123` |
 
-These are demonstration accounts. To go back to the original sample data, run:
+To restore the original sample data, run `py app.py --reset` (or `python3 app.py --reset`). Generated data files are not committed to Git.
+
+## Running the tests
+
+The project has 64 unittest tests:
 
 ```sh
-python app.py --reset
+py -B -m unittest discover -s tests -t . -v
 ```
 
-Generated data files are excluded from Git.
+On macOS and Linux, use `python3` instead of `py`.
 
-A Windows launcher is also included: `Start_FreshMart.pyw` opens the application. It requires a working Python file association.
+Each test docstring gives a test ID (for example `BD05`) and a type (Normal, Boundary or Invalid). Tests use their own temporary data folder, so they never change the files in `data/`.
 
-## VS Code
+## Using VS Code
 
-Open this repository folder, install the recommended Python extension and select your Python interpreter.
+1. Open the project folder in VS Code.
+2. Install the recommended extensions when prompted (Python and Pylance).
+3. Select a Python 3.10+ interpreter.
 
-Run and Debug provides **Run FreshMart** and **Run FreshMart (reset sample data)**. The Testing panel is set up to find the unittest suite.
+The **Run and Debug** view has two configurations: **Run FreshMart** and **Run FreshMart (reset sample data)**. The **Testing** view finds the unittest suite automatically.
 
 ## Project structure
 
-| Path | Responsibility |
-| --- | --- |
-| `app.py` | Application entry point |
-| `freshmart/models/` | Users, products, orders and order lines, invoices and notifications |
-| `freshmart/patterns/` | One file per design pattern: Builder, Observer, Strategy, State and Decorator |
-| `freshmart/system/` | `K2703191_FreshMartSystem`, the controller that the GUI calls, and `K2703191_Storage` for the JSON files |
-| `freshmart/ui/` | Login and registration, Administrator and Customer screens, invoice window and shared styles |
-| `freshmart/utils.py` | Money rounding, password hashing, input checks and the custom exceptions |
-| `freshmart/seed_data.py` | Creates the sample products and accounts |
-| `tests/` | unittest files, one for each pattern plus the system and validator tests |
-| `.vscode/` | Editor, debugger and extension recommendations |
-| `data/` | Generated local records |
-
-The GUI only calls `K2703191_FreshMartSystem`. The system class uses the models and patterns, and only `K2703191_Storage` reads and writes the JSON files.
-
-## Tests
-
-Run the 64 tests:
-
-```sh
-python -B -m unittest discover -s tests -t . -v
+```text
+K2703191_FreshMart/
+├── app.py                  Application entry point
+├── Start_FreshMart.pyw     Windows double-click launcher
+├── freshmart/
+│   ├── models/             Users, products, orders, invoices and notifications
+│   ├── patterns/           Builder, Observer, Strategy, State and Decorator (one file each)
+│   ├── system/             K2703191_FreshMartSystem controller and K2703191_Storage (JSON files)
+│   ├── ui/                 Login, Administrator, Customer and invoice windows, shared theme
+│   ├── utils.py            Money rounding, password hashing, input checks and custom exceptions
+│   └── seed_data.py        Sample products and accounts
+├── tests/                  One test file per pattern, plus system and validator tests
+├── data/                   Local records, generated on the first run
+└── .vscode/                Editor, debugger and extension settings
 ```
 
-Each test has an ID (for example `BD05`) and a type (Normal, Boundary or Invalid) in its docstring, matching the test tables in the report. Tests use their own temporary data, so they never change the files in `data/`.
+The GUI only talks to `K2703191_FreshMartSystem`. The system class uses the models and patterns, and only `K2703191_Storage` reads and writes the JSON files.
 
 ## Scope
 
-FreshMart is a single-user local prototype. It does not take real payments and has no shared database. Records are stored in local JSON files, so it should be used with demonstration data.
-
-The academic report is maintained separately from this source repository.
+FreshMart is a single-user local prototype for coursework. It does not take real payments and has no shared database. Use it with demonstration data only.
