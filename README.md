@@ -87,9 +87,10 @@ Each test docstring gives a test ID (for example `BD05`) and a type (Normal, Bou
 
 ## Using VS Code
 
-1. Open the project folder in VS Code.
-2. Install the recommended extensions when prompted (Python and Pylance).
-3. Select a Python 3.10+ interpreter.
+1. Open the project folder in VS Code. If you received the project as a zip, extract it first.
+2. When VS Code asks whether you trust the authors of the files in this folder, choose **Yes, I trust the authors**. In Restricted Mode, Run and Debug, the Testing view and the Python extension are turned off.
+3. Install the recommended extensions when prompted (Python and Pylance).
+4. Select a Python 3.10+ interpreter.
 
 The **Run and Debug** view has two configurations: **Run FreshMart** and **Run FreshMart (reset sample data)**. The **Testing** view finds the unittest suite automatically.
 
