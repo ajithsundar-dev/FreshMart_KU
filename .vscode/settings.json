@@ -12,8 +12,15 @@
   ],
   "files.exclude": {
     "**/__pycache__": true,
+    "**/.pytest_cache": true,
     "**/*.pyc": true,
-    "**/*.tmp": true
+    "**/*.tmp": true,
+    ".git": true,
+    ".gitignore": true,
+    ".gitattributes": true,
+    ".vscode": true,
+    "data/.gitkeep": true,
+    "*.cmd": true
   },
   "editor.rulers": [
     110
