@@ -46,8 +46,8 @@ All application classes use the `K2703191_` prefix.
 ### 1. Get the code
 
 ```sh
-git clone https://github.com/ajithsundar-dev/K2703191_FreshMart.git
-cd K2703191_FreshMart
+git clone https://github.com/ajithsundar-dev/FreshMart_KU.git
+cd FreshMart_KU
 ```
 
 ### 2. Check Python
@@ -96,7 +96,7 @@ The **Run and Debug** view has two configurations: **Run FreshMart** and **Run F
 ## Project structure
 
 ```text
-K2703191_FreshMart/
+FreshMart_KU/
 ├── app.py                  Application entry point
 ├── Start_FreshMart.pyw     Windows double-click launcher
 ├── freshmart/
